@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Motorkerékpár nyilvántartó</title>
+  </head>
+  <body>
+    <div id="app">
+      <div class="container py-5">
+ 
+        <h1 class="text-center mb-2">
+          Motorkerékpár nyilvántartó
+        </h1>
+ 
+        <p class="text-center text-secondary mb-5">
+          Saját motorkerékpár-nyilvántartásom
+        </p>
+ 
+        <div class="row g-3 mb-5">
+ 
+          <div class="col-md-4">
+            <div class="stat-card text-center">
+              <h6>Motorok száma</h6>
+              <h2 id="motorDarab">0</h2>
+            </div>
+          </div>
+ 
+          <div class="col-md-4">
+            <div class="stat-card text-center">
+              <h6>Összérték</h6>
+              <h2 id="osszertek">0 Ft</h2>
+            </div>
+          </div>
+ 
+          <div class="col-md-4">
+            <div class="stat-card text-center">
+              <h6>Átlagár</h6>
+              <h2 id="atlagar">0 Ft</h2>
+            </div>
+          </div>
+ 
+        </div>
+ 
+        <div class="stat-card mb-5">
+ 
+          <h3 class="mb-4">Új motorkerékpár hozzáadása</h3>
+ 
+          <form id="motorForm">
+ 
+            <div class="row g-3">
+ 
+              <div class="col-md-6">
+                <label class="form-label">Márka és típus</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="markaTipus"
+                  placeholder="Pl. Yamaha MT-07"
+                  required
+                >
+              </div>
+ 
+              <div class="col-md-6">
+                <label class="form-label">Ár (Ft)</label>
+                <input
+                  type="number"
+                  class="form-control"
+                  id="ar"
+                  placeholder="Pl. 2800000"
+                  min="0"
+                  step="1"
+                  required
+                >
+              </div>
+ 
+              <div class="col-md-6">
+                <label class="form-label">Eladó</label>
+                <select class="form-select" id="elado" required>
+                  <option value="">Válassz!</option>
+                  <option value="true">Igen</option>
+                  <option value="false">Nem</option>
+                </select>
+              </div>
+ 
+              <div class="col-md-6">
+                <label class="form-label">
+                  Hengerűrtartalom (cm³)
+                </label>
+                <input
+                  type="number"
+                  class="form-control"
+                  id="hengerurtartalom"
+                  placeholder="Pl. 689"
+                  min="1"
+                  step="1"
+                  required
+                >
+              </div>
+ 
+              <div class="col-md-6">
+                <label class="form-label">ABS</label>
+                <select class="form-select" id="abs" required>
+                  <option value="">Válassz!</option>
+                  <option value="true">Igen</option>
+                  <option value="false">Nem</option>
+                </select>
+              </div>
+ 
+              <div class="col-md-6 d-flex align-items-end">
+                <button
+                  type="submit"
+                  class="btn btn-primary w-100"
+                >
+                  + Motor felvétele
+                </button>
+              </div>
+ 
+            </div>
+ 
+          </form>
+        </div>
+ 
+        <h3 class="mb-4">Nyilvántartott motorkerékpárok</h3>
+ 
+        <div id="hibaUzenet"></div>
+ 
+        <div class="table-responsive">
+          <table class="table table-dark table-hover table-bordered">
+            <thead>
+              <tr>
+                <th>Márka és típus</th>
+                <th>Ár (Ft)</th>
+                <th>Eladó</th>
+                <th>Hengerűrtartalom</th>
+                <th>ABS</th>
+                <th>Művelet</th>
+              </tr>
+            </thead>
+ 
+            <tbody id="motorLista">
+            </tbody>
+          </table>
+        </div>
+ 
+      </div>
+    </div>
+ 
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

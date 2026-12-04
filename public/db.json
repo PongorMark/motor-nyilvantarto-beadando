@@ -1,0 +1,60 @@
+{
+  "motorok": [
+    {
+      "id": "1",
+      "markaTipus": "Yamaha MT-07",
+      "ar": 2800000,
+      "elado": true,
+      "hengerurtartalom": 689,
+      "abs": true
+    },
+    {
+      "id": "2",
+      "markaTipus": "Kawasaki Ninja 650",
+      "ar": 3200000,
+      "elado": false,
+      "hengerurtartalom": 649,
+      "abs": true
+    },
+    {
+      "id": "3",
+      "markaTipus": "Honda CB500F",
+      "ar": 1900000,
+      "elado": true,
+      "hengerurtartalom": 471,
+      "abs": true
+    },
+    {
+      "id": "4",
+      "markaTipus": "Suzuki GSX-S750",
+      "ar": 2500000,
+      "elado": true,
+      "hengerurtartalom": 749,
+      "abs": false
+    },
+    {
+      "id": "5",
+      "markaTipus": "BMW S1000RR",
+      "ar": 6500000,
+      "elado": false,
+      "hengerurtartalom": 999,
+      "abs": true
+    },
+    {
+      "markaTipus": "Suzuki Zsidó 1000SR",
+      "ar": 6000000,
+      "elado": false,
+      "hengerurtartalom": 998,
+      "abs": false,
+      "id": "1fKOMVj"
+    },
+    {
+      "markaTipus": "Harley Dávid csopper geci",
+      "ar": 1000000000000000000,
+      "elado": true,
+      "hengerurtartalom": 6000000000,
+      "abs": false,
+      "id": "JULHMIy"
+    }
+  ]
+}

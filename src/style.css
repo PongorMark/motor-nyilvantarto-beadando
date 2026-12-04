@@ -1,0 +1,108 @@
+body {
+    background: #10101b;
+    color: white;
+    min-height: 100vh;
+}
+ 
+.container {
+    max-width: 1100px;
+}
+ 
+h1 {
+    color: #a78bfa;
+    font-weight: bold;
+}
+ 
+h3 {
+    color: #a78bfa;
+}
+ 
+.stat-card {
+    background: #1c1c2e;
+    border: 1px solid #343454;
+    border-radius: 14px;
+    padding: 20px;
+}
+ 
+.stat-card h2 {
+    color: #a78bfa;
+}
+ 
+.stat-card h6 {
+    color: #aaa;
+}
+ 
+.btn-primary {
+    background: #7c3aed;
+    border-color: #7c3aed;
+}
+ 
+.btn-primary:hover {
+    background: #6d28d9;
+    border-color: #6d28d9;
+}
+ 
+.form-control,
+.form-select {
+    background: #1c1c2e;
+    color: white;
+    border-color: #343454;
+}
+ 
+.form-control:focus,
+.form-select:focus {
+    background: #1c1c2e;
+    color: white;
+    border-color: #7c3aed;
+    box-shadow: 0 0 0 0.2rem rgba(124, 58, 237, 0.25);
+}
+ 
+.form-control::placeholder {
+    color: #aaa;
+}
+ 
+.form-select option {
+    background: #1c1c2e;
+    color: white;
+}
+ 
+.form-label {
+    color: #ddd;
+}
+ 
+.table {
+    vertical-align: middle;
+}
+ 
+.table th {
+    color: #a78bfa;
+    white-space: nowrap;
+}
+ 
+.table td {
+    color: white;
+}
+ 
+.ar-alacsony {
+    color: #4ade80 !important;
+    font-weight: bold;
+}
+ 
+.ar-kozepes {
+    color: #facc15 !important;
+    font-weight: bold;
+}
+ 
+.ar-magas {
+    color: #f87171 !important;
+    font-weight: bold;
+}
+ 
+.cc-ertek {
+    color: #a78bfa !important;
+    font-weight: bold;
+}
+ 
+.alert {
+    border-radius: 10px;
+}
